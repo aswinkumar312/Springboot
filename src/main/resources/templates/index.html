@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Button Click Example</title>
+</head>
+<body>
+<h2>Click a button:</h2>
+<form action="/click" method="post">
+    <button type="submit" name="choice" value="Yes">Yes</button>
+    <button type="submit" name="choice" value="No">No</button>
+</form>
+
+<p th:text="${message}"></p>
+</body>
+</html>
